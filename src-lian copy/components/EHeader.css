@@ -1,0 +1,39 @@
+/* 核心样式：渐变背景 + 白色字体 + 自适应宽度 */
+.echarts-header {
+  /* 还原设计图的渐变背景（蓝紫色系渐变） */
+  background: linear-gradient(90deg, #c0cff3 0%, #0F3AAA 100%);
+  /* 白色字体 + 抗锯齿 */
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  /* 内边距还原设计（上下10px，左右16px） */
+  padding: 10px 16px;
+  /* 自适应宽度：100%占满父容器 */
+  width: 100%;
+  /* 盒模型：padding 不影响宽度 */
+  box-sizing: border-box;
+  /* 文字居中（可选，根据设计调整） */
+  display: flex;
+  align-items: center;
+  /* 圆角（如果设计有圆角，可添加） */
+  border-radius: 4px 4px 0 0;
+  /* 禁止文字换行 */
+  white-space: nowrap;
+  /* 溢出文字省略号 */
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* 标题样式细化 */
+.header-title {
+  flex: 1;
+  line-height: 1.5;
+}
+
+/* 响应式适配：小屏自动缩小字体 */
+@media (max-width: 768px) {
+  .echarts-header {
+    font-size: 12px;
+    padding: 8px 12px;
+  }
+}
